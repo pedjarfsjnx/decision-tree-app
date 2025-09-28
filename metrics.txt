@@ -1,0 +1,13 @@
+Target column used: N
+Accuracy: 0.9408
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.94      0.98      0.96       489
+           1       0.94      0.85      0.89       204
+
+    accuracy                           0.94       693
+   macro avg       0.94      0.92      0.93       693
+weighted avg       0.94      0.94      0.94       693
+
